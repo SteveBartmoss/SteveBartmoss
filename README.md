@@ -30,7 +30,7 @@
 
 <p align="center">
 
-<img 
+  <img 
       src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnRhazZwMjM3eHVudmxqeHprMmhvNGVtcGJtd2NyYzFucnM0czZ6aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CtVnM96GLP6KJcajgM/giphy.gif" 
       width="30%" 
   />
@@ -59,7 +59,7 @@ const steve = {
   architecture: ["MVC","MONOLIT","Single page applications","Domain Driven Desing","Hexagonal"],
   funFact: "There are two ways to write error-free programs; only the third one works",
   currentOccupation: ["Full stack developer for a company"],
-  challenge: "NeoFetch, new forum, raccoon"
+  challenge: "NeoFetch, raccoon"
 }
 ```
 
